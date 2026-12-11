@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img">
-  <title>~/.andev0x — focus, stack, runtime, mode</title>
+  <title>~/.anxng — focus, stack, runtime, mode</title>
   <style>
-    /* Same panel, same palette as every other card: the ~/.andev0x block is the
+    /* Same panel, same palette as every other card: the ~/.anxng block is the
        visual anchor the rest of the page copies. Keys #8b949e (6.2:1), separators
        #6e7681, values #3fb950 (7.5:1) — green only where it carries meaning.
        Amber #d29922 is used once, on the active shipping mode. */
@@ -22,7 +22,7 @@
 
   <rect class="panel" x="0.5" y="0.5" width="879" height="189" rx="12" />
 
-  <text x="32" y="44"><tspan class="hash">#</tspan><tspan class="head" dx="8">~/.andev0x</tspan></text>
+  <text x="32" y="44"><tspan class="hash">#</tspan><tspan class="head" dx="8">~/.anxng</tspan></text>
   <text class="dim" x="848" y="44" text-anchor="end">read only</text>
 
   <text y="82"><tspan class="key" x="32">focus</tspan><tspan class="eq" x="112">=</tspan><tspan class="val" x="136">distributed systems · storage · developer infrastructure</tspan></text>

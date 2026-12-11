@@ -7,7 +7,7 @@ I build backend systems that stay boring under load. Mostly **Go** and **Rust** 
 
 I optimize for clarity over cleverness and systems over shortcuts. When something is slow, I profile first and cache last.
 
-<img src="assets/config.svg" width="880" alt="~/.andev0x — focus: distributed systems, storage, developer infrastructure; stack: go, rust, typescript, python; runtime: postgres, redis, docker, kubernetes; mode: shipping" />
+<img src="assets/config.svg" width="880" alt="~/.anxng — focus: distributed systems, storage, developer infrastructure; stack: go, rust, typescript, python; runtime: postgres, redis, docker, kubernetes; mode: shipping" />
 
 ### telemetry
 
@@ -22,6 +22,6 @@ I optimize for clarity over cleverness and systems over shortcuts. When somethin
 ### contact
 
 <!-- icon-only metadata row: handles live in title + aria-label, no visible type -->
-<p align="left"><a href="https://andev0x.github.io/" title="web — andev0x.github.io" aria-label="web — andev0x.github.io"><img src="assets/contact/web.svg" width="22" height="20" alt="" /></a><a href="https://hachyderm.io/@andev0x" title="mastodon — @andev0x@hachyderm.io" aria-label="mastodon — @andev0x@hachyderm.io"><img src="assets/contact/mastodon.svg" width="40" height="20" alt="" /></a><a href="https://bsky.app/profile/andev0x.bsky.social" title="bluesky — @andev0x.bsky.social" aria-label="bluesky — @andev0x.bsky.social"><img src="assets/contact/bluesky.svg" width="40" height="20" alt="" /></a></p>
+<p align="left"><a href="https://anxng.github.io/" title="web — anxng.github.io" aria-label="web — anxng.github.io"><img src="assets/contact/web.svg" width="22" height="20" alt="" /></a><a href="https://hachyderm.io/@anxng" title="mastodon — @anxng@hachyderm.io" aria-label="mastodon — @anxng@hachyderm.io"><img src="assets/contact/mastodon.svg" width="40" height="20" alt="" /></a><a href="https://bsky.app/profile/anxng.bsky.social" title="bluesky — @anxng.bsky.social" aria-label="bluesky — @anxng.bsky.social"><img src="assets/contact/bluesky.svg" width="40" height="20" alt="" /></a></p>
 
 > simplicity over complexity · clarity over cleverness · systems over shortcuts
